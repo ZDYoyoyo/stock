@@ -1000,6 +1000,7 @@ stock_id,stock_name,industry,type
 4562,穎漢,,twse
 4563,百德,,tpex
 4564,元翎,,twse
+4565,宏偉,,tpex
 4566,時碩工業,,twse
 4568,科際精密,,tpex
 4569,六方科-KY,,twse
@@ -1754,6 +1755,7 @@ stock_id,stock_name,industry,type
 7794,宏碁智新,,tpex
 7795,長廣,,twse
 7799,禾榮科,,twse
+7801,華芸科技,,tpex
 7803,雲象科技-創,,twse
 7805,威聯通,,tpex
 7806,精華生醫,,tpex
@@ -1773,12 +1775,16 @@ stock_id,stock_name,industry,type
 7835,永悅健康-創,,twse
 7839,達人網,,tpex
 7842,天能綠電,,tpex
+7843,英柏得,,twse
 7848,騏億鑫,,tpex
 7855,和運租車,,twse
 7856,漢測,,tpex
+7861,貝爾威勒,,twse
 7867,特力屋,,twse
 7869,宏于電機,,tpex
+7872,登豐,,tpex
 7889,騰勢,,tpex
+7901,大大寬頻,,twse
 8011,台通,,twse
 8016,矽創,,twse
 8021,尖點,,twse
